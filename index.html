@@ -1,1 +1,333 @@
-<h1>CI/CD Pipeline - Meet Kalal</h1>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECHNOVA | Future Technology</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #080d19;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0c1424;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: radial-gradient(circle at center, #142c50, #080d19 70%);
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    color: #b8c5d8;
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #00d9ff;
+    color: #07111d;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.heading span {
+    color: #00e5ff;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #111d31;
+    padding: 35px 25px;
+    border: 1px solid #263c59;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b5c1d2;
+    line-height: 1.7;
+}
+
+.about {
+    text-align: center;
+    background: #0d1729;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #b5c1d2;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.project {
+    background: linear-gradient(135deg, #142a47, #101829);
+    border-radius: 15px;
+    padding: 40px 25px;
+    min-height: 180px;
+}
+
+.project h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.contact {
+    text-align: center;
+    background: #0d1729;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #17243a;
+    color: white;
+    border: 1px solid #34445e;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #00e5ff;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9ba9bc;
+    background: #080d19;
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">TECHNOVA.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <div>
+        <h1>Build Your <span>Digital Future</span></h1>
+        <p>
+            We create innovative digital experiences using
+            modern technology, creative ideas and smart solutions.
+        </p>
+        <a href="#services" class="btn">Explore Services →</a>
+    </div>
+</div>
+
+<section id="services">
+    <h2 class="heading">Our <span>Services</span></h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>🌐 Web Development</h3>
+            <p>Modern, responsive and professional websites for your business.</p>
+        </div>
+
+        <div class="card">
+            <h3>☁️ Cloud Computing</h3>
+            <p>Powerful cloud solutions with scalable infrastructure.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔐 Cyber Security</h3>
+            <p>Protect your digital assets with smart security solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 IT Support</h3>
+            <p>Professional technical support and networking services.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="heading">About <span>Us</span></h2>
+    <p>
+        TECHNOVA is a modern technology brand focused on delivering
+        innovative digital solutions. Our mission is to help businesses
+        grow through technology, creativity and innovation.
+    </p>
+</section>
+
+<section id="projects">
+    <h2 class="heading">Our <span>Projects</span></h2>
+
+    <div class="projects">
+        <div class="project">
+            <h3>🚀 Cloud Platform</h3>
+            <p>Modern cloud infrastructure project.</p>
+        </div>
+
+        <div class="project">
+            <h3>🌍 Business Website</h3>
+            <p>Responsive business website design.</p>
+        </div>
+
+        <div class="project">
+            <h3>🛡️ Security System</h3>
+            <p>Digital security and protection solution.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Us</span></h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 TECHNOVA. All Rights Reserved.
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Thank you! Your message has been submitted.");
+    this.reset();
+});
+</script>
+
+</body>
+</html>
