@@ -1,83 +1,83 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>XMASTER - Premium Gallery</title>
+<title>Kisan Mitra - किसान की अपनी वेबसाइट</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
- background:#090909;color:white;
- font-family:Arial,sans-serif;
-}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f9f1;color:#263526}
 header{
- background:#171717;padding:18px 5%;
- display:flex;align-items:center;
- justify-content:space-between;
- gap:15px;flex-wrap:wrap;
- position:sticky;top:0;z-index:10;
+ background:#155d32;color:white;padding:18px 6%;
+ display:flex;justify-content:space-between;align-items:center;
+ flex-wrap:wrap;gap:15px
 }
-.logo{font-size:30px;font-weight:bold;color:#ff1744}
-.logo span{color:white}
-.search{
- background:#292929;border:1px solid #444;
- padding:12px;border-radius:25px;
- color:white;width:280px;
-}
-nav{background:#202020;padding:15px 5%;display:flex;gap:25px;overflow-x:auto}
-nav a{color:#ddd;text-decoration:none;white-space:nowrap}
-nav a:hover{color:#ff1744}
+.logo{font-size:27px;font-weight:bold}
+.logo span{color:#b6ed79}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:15px}
+nav a:hover{color:#b6ed79}
 .hero{
- margin:25px 5%;height:300px;border-radius:15px;
- background:linear-gradient(90deg,#0009,#0002),
- url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1400') center/cover;
- display:flex;flex-direction:column;justify-content:center;
- padding:35px;
+ min-height:450px;
+ background:linear-gradient(#0005,#0007),
+ url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1500') center/cover;
+ display:flex;align-items:center;padding:50px 8%;color:white
 }
-.hero h1{font-size:45px;text-shadow:0 2px 10px #000}
-.hero p{margin-top:12px}
-.heading{margin:35px 5% 20px;font-size:25px}
-.heading span{color:#ff1744}
-.categories{margin:20px 5%;display:flex;gap:12px;flex-wrap:wrap}
-.categories button{
- background:#292929;color:white;border:0;
- padding:12px 22px;border-radius:25px;cursor:pointer;
+.hero h1{font-size:48px;margin-bottom:15px}
+.hero p{font-size:19px;line-height:1.7;max-width:600px}
+.btn{
+ display:inline-block;background:#8bc34a;color:#173c1e;
+ padding:14px 25px;margin-top:22px;
+ text-decoration:none;border-radius:7px;font-weight:bold
 }
-.categories button:hover{background:#ff1744}
-.gallery{
- margin:0 5% 50px;
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:22px;
+section{padding:65px 7%}
+.heading{text-align:center;font-size:32px;color:#155d32;margin-bottom:35px}
+.heading span{color:#8bc34a}
+.about{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:35px;align-items:center
+}
+.about img{width:100%;height:320px;object-fit:cover;border-radius:15px}
+.about p{line-height:1.9;color:#526052;font-size:17px}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:23px
 }
 .card{
- background:#191919;border-radius:12px;
- overflow:hidden;transition:.3s;cursor:pointer;
+ background:white;border-radius:12px;overflow:hidden;
+ box-shadow:0 4px 15px #0001;transition:.3s
 }
-.card:hover{transform:translateY(-7px);box-shadow:0 8px 25px #ff174433}
-.card img{
- width:100%;height:210px;object-fit:cover;
- display:block;
+.card:hover{transform:translateY(-7px)}
+.card img{width:100%;height:190px;object-fit:cover}
+.card-content{padding:20px}
+.card h3{color:#176333;margin-bottom:12px}
+.card p{color:#657365;line-height:1.6}
+.weather{
+ background:#e5f3dd;text-align:center;border-radius:15px;
+ padding:35px
 }
-.info{padding:15px}
-.info h3{font-size:17px;margin-bottom:9px}
-.info p{font-size:13px;color:#999}
-.tag{
- display:inline-block;background:#ff1744;
- padding:5px 9px;border-radius:4px;
- font-size:11px;margin-bottom:10px;
+.weather h3{font-size:25px;color:#155d32}
+.weather p{margin-top:12px;color:#526052}
+.contact{background:#eaf3e5}
+form{max-width:550px;margin:auto}
+input,textarea{
+ width:100%;padding:14px;margin-bottom:15px;
+ border:1px solid #cddcc7;border-radius:7px;font-size:15px
+}
+button{
+ background:#176333;color:white;border:0;padding:15px;
+ width:100%;border-radius:7px;cursor:pointer;font-size:16px
 }
 footer{
- background:#171717;text-align:center;
- padding:30px;color:#aaa;
+ background:#104426;color:white;text-align:center;padding:30px
 }
-footer span{color:#ff1744}
-@media(max-width:600px){
- .hero{height:230px}
- .hero h1{font-size:30px}
- .search{width:100%}
+@media(max-width:700px){
+ .hero h1{font-size:34px}
+ .about{grid-template-columns:1fr}
+ header{justify-content:center}
+ nav{justify-content:center}
 }
 </style>
 </head>
@@ -85,112 +85,118 @@ footer span{color:#ff1744}
 <body>
 
 <header>
- <div class="logo">XMASTER<span>.</span></div>
- <input type="search" class="search"
- id="search" placeholder="Search gallery...">
+ <div class="logo">🌾 KISAN <span>MITRA</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#crops">Crops</a>
+  <a href="#schemes">Yojana</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<nav>
- <a href="#">Home</a>
- <a href="#popular">Popular</a>
- <a href="#trending">Trending</a>
- <a href="#latest">Latest</a>
- <a href="#gallery">Gallery</a>
-</nav>
-
-<section class="hero">
- <h1>WELCOME TO XMASTER</h1>
- <p>Explore the premium visual gallery experience.</p>
+<section class="hero" id="home">
+ <div>
+  <h1>किसान की मेहनत,<br>देश की ताकत 🌱</h1>
+  <p>खेती से जुड़ी नई जानकारी, आधुनिक तकनीक और सरकारी योजनाओं की जानकारी अब एक ही जगह।</p>
+  <a href="#crops" class="btn">जानकारी प्राप्त करें →</a>
+ </div>
 </section>
 
-<div class="categories">
- <button onclick="filter('all')">All</button>
- <button onclick="filter('popular')">Popular</button>
- <button onclick="filter('trending')">Trending</button>
- <button onclick="filter('latest')">Latest</button>
-</div>
-
-<h2 class="heading" id="popular">Featured <span>Gallery</span></h2>
-
-<div class="gallery" id="gallery">
-
-<div class="card" data-type="popular">
- <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600">
- <div class="info">
-  <span class="tag">POPULAR</span>
-  <h3>Fashion Collection</h3>
-  <p>Premium Photo Gallery</p>
+<section id="about">
+ <h2 class="heading">हमारे <span>बारे में</span></h2>
+ <div class="about">
+  <img src="https://images.unsplash.com/photo-1523742815157-6b9b6b1f7b3c?w=900" alt="Farmer working in field">
+  <div>
+   <h2>किसानों के लिए एक नई पहल</h2>
+   <br>
+   <p>
+    Kisan Mitra का उद्देश्य किसानों को खेती की नई तकनीक,
+    फसलों की जानकारी, बीज, खाद और सरकारी योजनाओं
+    से जुड़ी उपयोगी जानकारी उपलब्ध कराना है।
+   </p>
+  </div>
  </div>
-</div>
+</section>
 
-<div class="card" data-type="trending">
- <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600">
- <div class="info">
-  <span class="tag">TRENDING</span>
-  <h3>Model Collection</h3>
-  <p>Featured Photography</p>
+<section id="crops">
+ <h2 class="heading">फसल की <span>जानकारी</span></h2>
+ <div class="cards">
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=700" alt="Wheat field">
+   <div class="card-content">
+    <h3>🌾 गेहूं</h3>
+    <p>गेहूं की खेती, सिंचाई और फसल प्रबंधन की जानकारी।</p>
+   </div>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1536630596251-b2a3d7e2e9b3?w=700" alt="Rice field">
+   <div class="card-content">
+    <h3>🌱 धान</h3>
+    <p>धान की खेती और फसल की देखभाल से जुड़ी जानकारी।</p>
+   </div>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a8c11?w=700" alt="Farm crops">
+   <div class="card-content">
+    <h3>🌽 मक्का</h3>
+    <p>मक्का की बुवाई और खेती के बारे में जानकारी।</p>
+   </div>
+  </div>
  </div>
-</div>
+</section>
 
-<div class="card" data-type="latest">
- <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600">
- <div class="info">
-  <span class="tag">NEW</span>
-  <h3>Style Collection</h3>
-  <p>Latest Fashion Gallery</p>
+<section id="schemes">
+ <h2 class="heading">सरकारी <span>योजनाएं</span></h2>
+ <div class="cards">
+  <div class="card">
+   <div class="card-content">
+    <h3>PM किसान सम्मान निधि</h3>
+    <p>किसानों के लिए केंद्र सरकार की आर्थिक सहायता योजना।</p>
+    <a href="https://pmkisan.gov.in/" class="btn">Official Website</a>
+   </div>
+  </div>
+  <div class="card">
+   <div class="card-content">
+    <h3>किसान क्रेडिट कार्ड</h3>
+    <p>खेती के लिए ऋण सुविधा की जानकारी प्राप्त करें।</p>
+    <a href="https://www.myscheme.gov.in/" class="btn">जानकारी देखें</a>
+   </div>
+  </div>
  </div>
-</div>
+</section>
 
-<div class="card" data-type="popular">
- <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=600">
- <div class="info">
-  <span class="tag">POPULAR</span>
-  <h3>Portrait Collection</h3>
-  <p>Premium Photography</p>
+<section>
+ <h2 class="heading">मौसम की <span>जानकारी</span></h2>
+ <div class="weather">
+  <h3>🌤️ किसान मौसम केंद्र</h3>
+  <p>अपने क्षेत्र का मौसम जानने के लिए मौसम विभाग की वेबसाइट देखें।</p>
+  <a href="https://mausam.imd.gov.in/" class="btn">मौसम देखें</a>
  </div>
-</div>
+</section>
 
-<div class="card" data-type="trending">
- <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600">
- <div class="info">
-  <span class="tag">TRENDING</span>
-  <h3>Beauty Collection</h3>
-  <p>Visual Gallery</p>
- </div>
-</div>
-
-<div class="card" data-type="latest">
- <img src="https://images.unsplash.com/photo-1526510747491-58f928ec870f?w=600">
- <div class="info">
-  <span class="tag">LATEST</span>
-  <h3>Editorial Collection</h3>
-  <p>New Photo Collection</p>
- </div>
-</div>
-
-</div>
+<section class="contact" id="contact">
+ <h2 class="heading">हमसे <span>संपर्क करें</span></h2>
+ <form id="contactForm">
+  <input type="text" placeholder="आपका नाम" required>
+  <input type="email" placeholder="आपका ईमेल" required>
+  <textarea rows="5" placeholder="अपना संदेश लिखें" required></textarea>
+  <button type="submit">संदेश भेजें</button>
+ </form>
+</section>
 
 <footer>
- <h2>XMASTER<span>.</span></h2>
- <p>Premium Visual Gallery | © 2026</p>
- <p>All models depicted are adults. 18+ audience only.</p>
+ <h2>🌾 KISAN MITRA</h2>
+ <p>किसान खुशहाल, देश खुशहाल 🇮🇳</p>
+ <br>
+ <p>© 2026 Kisan Mitra. All Rights Reserved.</p>
 </footer>
 
 <script>
-function filter(type){
- document.querySelectorAll('.card').forEach(card=>{
-  card.style.display =
-  type==='all'||card.dataset.type===type
-  ?'block':'none';
- });
-}
-
-document.getElementById('search').addEventListener('input',function(){
- let value=this.value.toLowerCase();
- document.querySelectorAll('.card').forEach(card=>{
-  card.style.display=card.innerText.toLowerCase().includes(value)
-  ?'block':'none';
- });
+document.getElementById("contactForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("धन्यवाद! आपका संदेश प्राप्त हुआ।");
+ this.reset();
 });
 </script>
 
